@@ -1,0 +1,2 @@
+plugins { id "com.android.application" }
+android { namespace "org.biblehymn.app"; compileSdk 35; defaultConfig { applicationId "org.biblehymn.app"; minSdk 29; targetSdk 34; versionCode 1; versionName "1.0" } }
